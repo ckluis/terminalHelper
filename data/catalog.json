@@ -1,0 +1,3462 @@
+[
+  {
+    "name": "act3",
+    "desc": "Glance at the last 3 runs of your Github Actions"
+  },
+  {
+    "name": "ad",
+    "desc": "An adaptable text editor"
+  },
+  {
+    "name": "adguardian-term",
+    "desc": "An AdGuard Home terminal monitoring tool"
+  },
+  {
+    "name": "aerc",
+    "desc": "A pretty good email client"
+  },
+  {
+    "name": "age",
+    "desc": "A simple, modern and secure file encryption tool"
+  },
+  {
+    "name": "aic",
+    "desc": "Fetch the latest changelogs for popular AI coding assistants"
+  },
+  {
+    "name": "aichat",
+    "desc": "all-in-one AI powered CLI chat and copilot"
+  },
+  {
+    "name": "aider",
+    "desc": "AI pair programming in your terminal"
+  },
+  {
+    "name": "aim",
+    "desc": "A command line download/upload tool with resume"
+  },
+  {
+    "name": "ali",
+    "desc": "A load testing tool capable of performing real-time analysis"
+  },
+  {
+    "name": "amfora",
+    "desc": "A fancy terminal browser for the Gemini protocol"
+  },
+  {
+    "name": "amp",
+    "desc": "A complete text editor for your terminal"
+  },
+  {
+    "name": "amux",
+    "desc": "A TUI for easily running parallel coding agents"
+  },
+  {
+    "name": "andcli",
+    "desc": "A 2FA TUI for your shell"
+  },
+  {
+    "name": "angryoxide",
+    "desc": "A WiFi attack and pentesting tool built in Rust"
+  },
+  {
+    "name": "apisnip",
+    "desc": "A TUI tool for trimming OpenAPI specifications"
+  },
+  {
+    "name": "aptui",
+    "desc": "A TUI package manager for APT-based Linux distributions"
+  },
+  {
+    "name": "apw",
+    "desc": "A CLI for Apple Passwords (also known as iCloud Keychain)"
+  },
+  {
+    "name": "arduino-cli-interactive",
+    "desc": "An Interactive way to use the arduino-cli"
+  },
+  {
+    "name": "aria2",
+    "desc": "The ultra fast download utility"
+  },
+  {
+    "name": "aria2tui",
+    "desc": "A TUI client for the aria2 download utility"
+  },
+  {
+    "name": "asak",
+    "desc": "A cross-platform audio recording/playback CLI tool with a TUI"
+  },
+  {
+    "name": "asciinema",
+    "desc": "A terminal session recorder"
+  },
+  {
+    "name": "asn",
+    "desc": "ASN lookup tool and traceroute server"
+  },
+  {
+    "name": "ast-grep",
+    "desc": "A CLI tool for code structural search, lint and rewriting"
+  },
+  {
+    "name": "astroterm",
+    "desc": "A terminal-based star map"
+  },
+  {
+    "name": "atac",
+    "desc": "A simple API client (postman like) in your terminal"
+  },
+  {
+    "name": "atop",
+    "desc": "An advanced interactive monitor for linux systems"
+  },
+  {
+    "name": "atuin",
+    "desc": "Sync, search and backup shell history"
+  },
+  {
+    "name": "auggie",
+    "desc": "All the power of Augment Code in your terminal"
+  },
+  {
+    "name": "austin-tui",
+    "desc": "The top-like text-based user interface for Austin"
+  },
+  {
+    "name": "awsesh",
+    "desc": "A charming TUI for AWS SSO session management"
+  },
+  {
+    "name": "az-tui",
+    "desc": "A TUI for managing Azure Container Apps"
+  },
+  {
+    "name": "b4n",
+    "desc": "A terminal user interface (TUI) for the Kubernetes API"
+  },
+  {
+    "name": "bacon",
+    "desc": "A background rust code checker"
+  },
+  {
+    "name": "bagels",
+    "desc": "A powerful expense tracker that lives in your terminal"
+  },
+  {
+    "name": "ballast",
+    "desc": "A tool for snapshot load testing APIs"
+  },
+  {
+    "name": "bandwhich",
+    "desc": "Terminal bandwidth utilization tool"
+  },
+  {
+    "name": "basalt",
+    "desc": "A TUI for managing Obsidian vaults and notes"
+  },
+  {
+    "name": "basilk",
+    "desc": "A TUI to manage your tasks with minimal kanban logic"
+  },
+  {
+    "name": "bat",
+    "desc": "A cat(1) clone with wings"
+  },
+  {
+    "name": "bbcli",
+    "desc": "A TUI and CLI for accessing BBC News in the terminal"
+  },
+  {
+    "name": "bbrew",
+    "desc": "A Homebrew TUI Manager"
+  },
+  {
+    "name": "bcal",
+    "desc": "Bits, bytes and address calculator"
+  },
+  {
+    "name": "benben",
+    "desc": "A fast and efficient command line audio player and audio converter"
+  },
+  {
+    "name": "bfs",
+    "desc": "A breadth-first version of the UNIX find command"
+  },
+  {
+    "name": "bibiman",
+    "desc": "A simple TUI for handling your BibLaTeX database"
+  },
+  {
+    "name": "binsider",
+    "desc": "Analyze ELF binaries like a boss"
+  },
+  {
+    "name": "bit",
+    "desc": "Terminal ANSI Logo Designer & Font Library"
+  },
+  {
+    "name": "bitchat-tui",
+    "desc": "A TUI client for bitchat"
+  },
+  {
+    "name": "bkp",
+    "desc": "Utility that makes backups of your files/directories"
+  },
+  {
+    "name": "blink",
+    "desc": "tiniest x86-64-linux emulator"
+  },
+  {
+    "name": "bluetui",
+    "desc": "TUI for managing bluetooth on Linux"
+  },
+  {
+    "name": "bluetuith",
+    "desc": "A TUI bluetooth manager for Linux"
+  },
+  {
+    "name": "blueutil-tui",
+    "desc": "A TUI for macOS to interact with bluetooth devices"
+  },
+  {
+    "name": "bmm",
+    "desc": "Get to your bookmarks in a flash"
+  },
+  {
+    "name": "bmon",
+    "desc": "Bandwidth monitor and rate estimator"
+  },
+  {
+    "name": "bombadillo",
+    "desc": "A non-web client for the terminal, supporting Gopher, Gemini"
+  },
+  {
+    "name": "bookokrat",
+    "desc": "A terminal EPUB / PDF ebook reader"
+  },
+  {
+    "name": "bottom",
+    "desc": "Yet another cross-platform graphical process/system monitor"
+  },
+  {
+    "name": "bpftop",
+    "desc": "Dynamic real-time view of running eBPF programs"
+  },
+  {
+    "name": "braindrop",
+    "desc": "A terminal-based client for raindrop.io"
+  },
+  {
+    "name": "branchlet",
+    "desc": "Manage Git worktrees with automation from the terminal"
+  },
+  {
+    "name": "broot",
+    "desc": "A new way to see and navigate directory trees"
+  },
+  {
+    "name": "brows",
+    "desc": "A GitHub releases browser for the terminal"
+  },
+  {
+    "name": "browsr",
+    "desc": "A pleasant file explorer in your terminal supporting all filesystems"
+  },
+  {
+    "name": "bt",
+    "desc": "Interactive tree-like terminal file manager"
+  },
+  {
+    "name": "btop",
+    "desc": "A terminal monitor of resources"
+  },
+  {
+    "name": "bugstalker",
+    "desc": "A Modern Rust debugger for Linux x86-64"
+  },
+  {
+    "name": "buku",
+    "desc": "Personal mini-web in text"
+  },
+  {
+    "name": "byobu",
+    "desc": "Text-based window manager and terminal multiplexer"
+  },
+  {
+    "name": "calcure",
+    "desc": "Modern, customizable TUI calendar and task manager"
+  },
+  {
+    "name": "calcurse",
+    "desc": "A calendar and scheduling application for the command line"
+  },
+  {
+    "name": "caligula",
+    "desc": "A user-friendly, lightweight TUI for disk imaging"
+  },
+  {
+    "name": "caps-log",
+    "desc": "A small TUI journaling tool"
+  },
+  {
+    "name": "carbon-now-cli",
+    "desc": "generate beautiful images of your code from right inside your terminal"
+  },
+  {
+    "name": "cargo-geiger",
+    "desc": "Detects usage of unsafe Rust in a Rust crate and its dependencies"
+  },
+  {
+    "name": "cargo-seek",
+    "desc": "A TUI for searching, adding and installing cargo crates"
+  },
+  {
+    "name": "cargo-selector",
+    "desc": "Cargo subcommand to select and execute binary/example targets"
+  },
+  {
+    "name": "cariddi",
+    "desc": "A tool to crawl urls, scan endpoints, secrets, api keys"
+  },
+  {
+    "name": "carl",
+    "desc": "a cal(1) alternative calendar for the command-line"
+  },
+  {
+    "name": "cashd",
+    "desc": "A fast and cozy TUI for personal finance management"
+  },
+  {
+    "name": "castero",
+    "desc": "A TUI podcast client for the terminal"
+  },
+  {
+    "name": "cava",
+    "desc": "Cross-platform Audio Visualizer for Alsa"
+  },
+  {
+    "name": "celerator",
+    "desc": "Monitor and debug celery tasks in the terminal"
+  },
+  {
+    "name": "cgdb",
+    "desc": "A curses (terminal-based) interface to the GNU Debugger"
+  },
+  {
+    "name": "chatuino",
+    "desc": "A feature rich TUI Twitch chat client"
+  },
+  {
+    "name": "chawan",
+    "desc": "A TUI web browser"
+  },
+  {
+    "name": "chdig",
+    "desc": "Dig into ClickHouse with TUI interface"
+  },
+  {
+    "name": "chiko",
+    "desc": "A TUI gRPC client"
+  },
+  {
+    "name": "chmod-cli",
+    "desc": "effortlessly generate chmod commands"
+  },
+  {
+    "name": "cidr",
+    "desc": "A CLI to perform various actions on CIDR ranges"
+  },
+  {
+    "name": "circumflex",
+    "desc": "It's Hacker News in your terminal"
+  },
+  {
+    "name": "claude-code",
+    "desc": "An agentic coding tool that lives in your terminal, from Anthropic"
+  },
+  {
+    "name": "claws",
+    "desc": "A TUI for AWS resource management"
+  },
+  {
+    "name": "cliamp",
+    "desc": "A terminal music player inspired by winamp"
+  },
+  {
+    "name": "climp",
+    "desc": "A minimal CLI media player"
+  },
+  {
+    "name": "clipboard",
+    "desc": "Your new, ridonkulously smart clipboard manager"
+  },
+  {
+    "name": "clipse",
+    "desc": "Configurable TUI clipboard manager for Unix"
+  },
+  {
+    "name": "cloc",
+    "desc": "Count lines of code in many programming languages"
+  },
+  {
+    "name": "cloctui",
+    "desc": "A TUI interface for CLOC (Count Lines of Code)"
+  },
+  {
+    "name": "cloudflare-speed-cli",
+    "desc": "A terminal interface for cloudflare's internet speed tester"
+  },
+  {
+    "name": "cmatrix",
+    "desc": "Matrix like effect in your terminal"
+  },
+  {
+    "name": "cmdperf",
+    "desc": "Benchmark and compare shell commands interactively"
+  },
+  {
+    "name": "cmus",
+    "desc": "Small, fast and powerful console music player"
+  },
+  {
+    "name": "cobib",
+    "desc": "The Console Bibliography"
+  },
+  {
+    "name": "coderabbit",
+    "desc": "Free AI Code Reviews in the CLI"
+  },
+  {
+    "name": "codex",
+    "desc": "Lightweight coding agent that runs in your terminal from OpenAI"
+  },
+  {
+    "name": "cointop",
+    "desc": "cryptocurrency tracking for hackers that like htop"
+  },
+  {
+    "name": "comchan",
+    "desc": "A blazingly fast, minimal, and beginner-friendly serial monitor"
+  },
+  {
+    "name": "cotp",
+    "desc": "trusted, encrypted, TOTP/HOTP authenticator with import functionality"
+  },
+  {
+    "name": "countryfetch",
+    "desc": "A neofetch-like tool for fetching information about your country"
+  },
+  {
+    "name": "cpufetch",
+    "desc": "Simple yet fancy CPU architecture fetching tool"
+  },
+  {
+    "name": "cpx",
+    "desc": "A batteries-included Cargo-like CLI for C++"
+  },
+  {
+    "name": "crates-tui",
+    "desc": "A TUI for exploring crates.io"
+  },
+  {
+    "name": "croc",
+    "desc": "Easily and securely send things from one computer to another"
+  },
+  {
+    "name": "cronboard",
+    "desc": "A terminal tool for managing cron jobs locally and on servers"
+  },
+  {
+    "name": "csvi",
+    "desc": "A simple cross-platform terminal CSV editor"
+  },
+  {
+    "name": "csvlens",
+    "desc": "a csv viewer like less but made for csv"
+  },
+  {
+    "name": "ctop",
+    "desc": "A top-like interface for container metrics"
+  },
+  {
+    "name": "cueitup",
+    "desc": "Inspect messages in an AWS SQS queue"
+  },
+  {
+    "name": "cull",
+    "desc": "Interactive TUI disk space analyzer"
+  },
+  {
+    "name": "curl",
+    "desc": "A command line tool and library for transferring data"
+  },
+  {
+    "name": "curlie",
+    "desc": "The power of curl, the ease of use of httpie"
+  },
+  {
+    "name": "cy",
+    "desc": "A time traveling terminal multiplexer"
+  },
+  {
+    "name": "cyme",
+    "desc": "List system USB buses and devices"
+  },
+  {
+    "name": "daff",
+    "desc": "align and compare tables"
+  },
+  {
+    "name": "datui",
+    "desc": "Data Exploration in the Terminal"
+  },
+  {
+    "name": "dawn",
+    "desc": "A distraction-free writing environment"
+  },
+  {
+    "name": "daylight",
+    "desc": "Track sunrise and sunset times in the terminal"
+  },
+  {
+    "name": "dblab",
+    "desc": "The database client designed for command line specialists"
+  },
+  {
+    "name": "dcv",
+    "desc": "A TUI viewer for docker-compose"
+  },
+  {
+    "name": "ddgr",
+    "desc": "DuckDuckGo from the terminal"
+  },
+  {
+    "name": "ddv",
+    "desc": "A TUI to view Amazon DynamoDB in the terminal"
+  },
+  {
+    "name": "dealve-tui",
+    "desc": "Delve into game deals from your terminal"
+  },
+  {
+    "name": "deletor",
+    "desc": "Manage & delete files efficiently with an interactive TUI"
+  },
+  {
+    "name": "delta",
+    "desc": "A viewer for git and diff output"
+  },
+  {
+    "name": "depot",
+    "desc": "Replace docker build with depot build for faster container image builds"
+  },
+  {
+    "name": "desed",
+    "desc": "Demystify and debug your sed scripts, from the comfort of your terminal"
+  },
+  {
+    "name": "devzat",
+    "desc": "A tool to chat over SSH"
+  },
+  {
+    "name": "dhv",
+    "desc": "A TUI for visually exploring disassembled Python bytecode"
+  },
+  {
+    "name": "diffnav",
+    "desc": "A git diff pager based on delta but with a file tree"
+  },
+  {
+    "name": "difftastic",
+    "desc": "A structural diff that understands syntax"
+  },
+  {
+    "name": "dijo",
+    "desc": "scriptable, curses-based, digital habit tracker"
+  },
+  {
+    "name": "dirsearch",
+    "desc": "A web path scanner for finding hidden files and directories"
+  },
+  {
+    "name": "diskonaut",
+    "desc": "terminal disk space navigator"
+  },
+  {
+    "name": "dive",
+    "desc": "A tool for exploring each layer in a docker image"
+  },
+  {
+    "name": "dns53",
+    "desc": "Expose your EC2 quickly, easily and privately within a VPC"
+  },
+  {
+    "name": "dnspyre",
+    "desc": "A CLI tool for a high QPS DNS benchmark"
+  },
+  {
+    "name": "docfd",
+    "desc": "TUI multiline fuzzy document finder"
+  },
+  {
+    "name": "dog",
+    "desc": "A command-line DNS client"
+  },
+  {
+    "name": "doggo",
+    "desc": "A command-line DNS client for humans"
+  },
+  {
+    "name": "dolphie",
+    "desc": "Realtime MySQL health monitoring in the terminal"
+  },
+  {
+    "name": "domain-check",
+    "desc": "A fast, powerful CLI tool for checking domain availability"
+  },
+  {
+    "name": "dooit",
+    "desc": "A TUI todo manager for the terminal"
+  },
+  {
+    "name": "dotbins",
+    "desc": "Keep updated binaries in your dotfiles"
+  },
+  {
+    "name": "dotenvhub",
+    "desc": "A TUI to manage your .env files in the terminal"
+  },
+  {
+    "name": "dotstate",
+    "desc": "A modern, secure, and user-friendly dotfile manager"
+  },
+  {
+    "name": "doxx",
+    "desc": "A viewer for Microsoft Word .docx files in the terminal"
+  },
+  {
+    "name": "dra",
+    "desc": "A command line tool to download release assets from GitHub"
+  },
+  {
+    "name": "drft",
+    "desc": "A diff re/viewer and file tree viewer"
+  },
+  {
+    "name": "dry",
+    "desc": "A Docker manager for the terminal"
+  },
+  {
+    "name": "dstask",
+    "desc": "A CLI TODO manager with git-based sync + markdown notes"
+  },
+  {
+    "name": "dstp",
+    "desc": "Run common networking tests against any site"
+  },
+  {
+    "name": "dte",
+    "desc": "A small, configurable console text editor"
+  },
+  {
+    "name": "dtop",
+    "desc": "A high-performance TUI for Docker container management"
+  },
+  {
+    "name": "dua",
+    "desc": "View disk space usage and delete unwanted data, fast"
+  },
+  {
+    "name": "ducker",
+    "desc": "A slightly quackers Docker TUI"
+  },
+  {
+    "name": "duf",
+    "desc": "Disk Usage/Free Utility - a better 'df' alternative"
+  },
+  {
+    "name": "dug",
+    "desc": "A global DNS propagation checker on your CLI"
+  },
+  {
+    "name": "dunk",
+    "desc": "Prettier git diffs in the terminal"
+  },
+  {
+    "name": "durdraw",
+    "desc": "Versatile ASCII and ANSI Art text editor for terminals"
+  },
+  {
+    "name": "dusage",
+    "desc": "A command line disk usage information tool"
+  },
+  {
+    "name": "dust",
+    "desc": "A more intuitive version of du in rust"
+  },
+  {
+    "name": "dyff",
+    "desc": "diff tool for YAML files, and sometimes JSON"
+  },
+  {
+    "name": "dysk",
+    "desc": "A linux utility listing your filesystems"
+  },
+  {
+    "name": "e1s",
+    "desc": "A TUI for managing AWS ECS Resources"
+  },
+  {
+    "name": "e2c",
+    "desc": "A TUI application for managing AWS EC2 instances"
+  },
+  {
+    "name": "ec",
+    "desc": "An easy terminal native 3-way git conflict resolver"
+  },
+  {
+    "name": "ecscope",
+    "desc": "monitor AWS ECS resources from the terminal"
+  },
+  {
+    "name": "eddy",
+    "desc": "Simple, fast CLI file encryption tool"
+  },
+  {
+    "name": "edit",
+    "desc": "A TUI editor inspired by MS-DOS for Windows"
+  },
+  {
+    "name": "eg",
+    "desc": "Useful examples at the command line"
+  },
+  {
+    "name": "eget",
+    "desc": "Easily install prebuilt binaries from GitHub"
+  },
+  {
+    "name": "eilmeldung",
+    "desc": "A TUI RSS reader, customizable and powerful"
+  },
+  {
+    "name": "ekphos",
+    "desc": "A lightweight, fast, terminal-based markdown research tool"
+  },
+  {
+    "name": "elia",
+    "desc": "A TUI ChatGPT client built with Textual"
+  },
+  {
+    "name": "elinks",
+    "desc": "A full-featured text www browser"
+  },
+  {
+    "name": "emacs",
+    "desc": "The extensible, customizable, free/libre display editor"
+  },
+  {
+    "name": "endcord",
+    "desc": "A feature rich Discord TUI client"
+  },
+  {
+    "name": "enola",
+    "desc": "A CLI tool to search for usernames across social networks"
+  },
+  {
+    "name": "envdiff",
+    "desc": "A CLI tool to snapshot and diff environments"
+  },
+  {
+    "name": "envfetch",
+    "desc": "Lightweight cross-platform CLI tool for working with environment variables"
+  },
+  {
+    "name": "envx",
+    "desc": "A powerful and secure TUI environment variable manager"
+  },
+  {
+    "name": "erdtree",
+    "desc": "A general purpose filesystem and disk-usage utility"
+  },
+  {
+    "name": "ereandel",
+    "desc": "A Gemini web browser using shell script"
+  },
+  {
+    "name": "erldash",
+    "desc": "A simple, terminal-based Erlang dashboard"
+  },
+  {
+    "name": "euporie",
+    "desc": "Jupyter notebooks in the terminal"
+  },
+  {
+    "name": "eva",
+    "desc": "A calculator REPL, similar to bc"
+  },
+  {
+    "name": "exa",
+    "desc": "The original modern replacement for ls"
+  },
+  {
+    "name": "exosphere",
+    "desc": "A CLI / TUI for aggregated patch reporting & system status monitoring"
+  },
+  {
+    "name": "eza",
+    "desc": "A modern replacement for ls"
+  },
+  {
+    "name": "fastfetch",
+    "desc": "Like neofetch, but much faster"
+  },
+  {
+    "name": "fat",
+    "desc": "A modern, TUI file and archive viewer for your terminal"
+  },
+  {
+    "name": "fblog",
+    "desc": "Small command-line JSON Log viewer"
+  },
+  {
+    "name": "fclones",
+    "desc": "Efficient duplicate file finder and remover"
+  },
+  {
+    "name": "fd",
+    "desc": "A simple, fast and user-friendly alternative to 'find'"
+  },
+  {
+    "name": "feluda",
+    "desc": "Detect license usage restrictions in your project"
+  },
+  {
+    "name": "fend",
+    "desc": "An arbitrary-precision unit-aware calculator"
+  },
+  {
+    "name": "fex",
+    "desc": "A command-line file explorer prioritizing quick navigation"
+  },
+  {
+    "name": "ffmpeg",
+    "desc": "record, convert and stream audio and video in the terminal"
+  },
+  {
+    "name": "ffuf",
+    "desc": "Fuzz Faster U Fool"
+  },
+  {
+    "name": "filessh",
+    "desc": "A fast and convenient TUI file browser for remote servers"
+  },
+  {
+    "name": "flamelens",
+    "desc": "An interactive flamegraph viewer in the terminal"
+  },
+  {
+    "name": "flameshow",
+    "desc": "A flamegraph viewer in the terminal"
+  },
+  {
+    "name": "flawz",
+    "desc": "A TUI for browsing CVE security vulnerabilities"
+  },
+  {
+    "name": "fli",
+    "desc": "A command-line tool that simplifies AWS VPC Flow Logs analysis"
+  },
+  {
+    "name": "flowcontrol",
+    "desc": "Flow Control: a programmer's text editor"
+  },
+  {
+    "name": "flowrs",
+    "desc": "A TUI application for Apache Airflow"
+  },
+  {
+    "name": "fm",
+    "desc": "A minimalistic file manager for the terminal"
+  },
+  {
+    "name": "fnc",
+    "desc": "interactive text-based user interface for Fossil"
+  },
+  {
+    "name": "fnm",
+    "desc": "fast and simple node.js version manager in rust"
+  },
+  {
+    "name": "fnt",
+    "desc": "apt for fonts, the missing font manager for macOS and Linux"
+  },
+  {
+    "name": "fnug",
+    "desc": "Run all your lints, tests and commands at once"
+  },
+  {
+    "name": "forgit",
+    "desc": "A utility tool powered by fzf for using Git interactively"
+  },
+  {
+    "name": "fork-cleaner",
+    "desc": "A tool to clean up old and inactive forks on your GitHub account"
+  },
+  {
+    "name": "fq",
+    "desc": "jq for binary formats"
+  },
+  {
+    "name": "framework-tool-tui",
+    "desc": "A TUI for controlling and monitoring Framework Computers"
+  },
+  {
+    "name": "fresh",
+    "desc": "A text editor for your terminal, easy, powerful and fast"
+  },
+  {
+    "name": "froggit",
+    "desc": "A modern, minimalist Git TUI"
+  },
+  {
+    "name": "frogmouth",
+    "desc": "A Markdown browser for your terminal"
+  },
+  {
+    "name": "fselect",
+    "desc": "Find files with SQL-like queries"
+  },
+  {
+    "name": "ftdv",
+    "desc": "File Tree Diff Viewer"
+  },
+  {
+    "name": "fuzpad",
+    "desc": "A minimalistic note management solution powered by fzf"
+  },
+  {
+    "name": "fx",
+    "desc": "command-line tool and terminal JSON viewer"
+  },
+  {
+    "name": "fzf",
+    "desc": "A command-line fuzzy finder"
+  },
+  {
+    "name": "fztea",
+    "desc": "A flipperzero remote control locally in the terminal and ssh"
+  },
+  {
+    "name": "g",
+    "desc": "A feature-rich, customizable, and cross-platform ls alternative"
+  },
+  {
+    "name": "g1c",
+    "desc": "Google Cloud Instances Terminal UI Manager"
+  },
+  {
+    "name": "gallery-dl",
+    "desc": "Download image galleries and collections from image hosting sites"
+  },
+  {
+    "name": "gama",
+    "desc": "Manage your GitHub Actions from the terminal"
+  },
+  {
+    "name": "gaze",
+    "desc": "Executes commands for you"
+  },
+  {
+    "name": "gcli",
+    "desc": "A Portable Git(hub|lab|tea)/Forgejo/Bugzilla CLI tool"
+  },
+  {
+    "name": "gdb",
+    "desc": "The GNU Project Debugger"
+  },
+  {
+    "name": "gdu",
+    "desc": "Pretty fast disk usage analyzer"
+  },
+  {
+    "name": "gemini-cli",
+    "desc": "An AI agent that brings the power of Gemini directly into your terminal"
+  },
+  {
+    "name": "gfold",
+    "desc": "A CLI tool that helps you keep track of multiple Git repositories"
+  },
+  {
+    "name": "ggh",
+    "desc": "Recall your SSH sessions"
+  },
+  {
+    "name": "gh-dash",
+    "desc": "An interactive GitHub Dashboard for your terminal"
+  },
+  {
+    "name": "ghfetch",
+    "desc": "A CLI tool to fetch GitHub user information"
+  },
+  {
+    "name": "ghq",
+    "desc": "Remote repository management made easy"
+  },
+  {
+    "name": "gita",
+    "desc": "A command-line tool to manage multiple git repos"
+  },
+  {
+    "name": "git-cc",
+    "desc": "a git extension to help write conventional commits"
+  },
+  {
+    "name": "git-cliff",
+    "desc": "Changelog generator for git repositories"
+  },
+  {
+    "name": "gitid",
+    "desc": "Manage multiple Git identities through a TUI"
+  },
+  {
+    "name": "git-interactive-rebase-tool",
+    "desc": "An improved sequence editor for Git"
+  },
+  {
+    "name": "gitlogue",
+    "desc": "A git commit history replay tool for the terminal"
+  },
+  {
+    "name": "gitnr",
+    "desc": "A CLI / TUI to generate .gitignore files using templates"
+  },
+  {
+    "name": "gitsnip",
+    "desc": "A CLI tool to download specific folders from a git repository"
+  },
+  {
+    "name": "git-split-diffs",
+    "desc": "Syntax highlighted side-by-side diffs in your terminal"
+  },
+  {
+    "name": "gittop",
+    "desc": "A TUI for visualizing Git repository statistics"
+  },
+  {
+    "name": "gittype",
+    "desc": "A terminal code-typing game that turns your source code into typing challenges"
+  },
+  {
+    "name": "gitu",
+    "desc": "A TUI Git client inspired by Magit"
+  },
+  {
+    "name": "gitui",
+    "desc": "A blazing fast TUI for git written in rust"
+  },
+  {
+    "name": "gitv",
+    "desc": "View and manage your GitHub issues directly from the terminal"
+  },
+  {
+    "name": "git-who",
+    "desc": "Git blame for file trees"
+  },
+  {
+    "name": "glances",
+    "desc": "A cross platform top/htop alternative in python"
+  },
+  {
+    "name": "glow",
+    "desc": "Render markdown on the CLI, with pizzazz"
+  },
+  {
+    "name": "glues",
+    "desc": "A vim-inspired, privacy-first TUI note-taking app"
+  },
+  {
+    "name": "goaccess",
+    "desc": "a real-time web log analyzer and interactive viewer"
+  },
+  {
+    "name": "gobackup",
+    "desc": "A CLI tool to backup your databases, files to cloud storage"
+  },
+  {
+    "name": "gobang",
+    "desc": "A cross platform TUI database management tool written in Rust"
+  },
+  {
+    "name": "gocker",
+    "desc": "TUI for Docker management"
+  },
+  {
+    "name": "gocovsh",
+    "desc": "A shell for interacting with Go coverage profiles"
+  },
+  {
+    "name": "godap",
+    "desc": "A complete terminal user interface (TUI) for LDAP"
+  },
+  {
+    "name": "goji",
+    "desc": "Commitizen-like tool for formatting commit messages using emojis"
+  },
+  {
+    "name": "gollama",
+    "desc": "Go manage your ollama models"
+  },
+  {
+    "name": "gomi",
+    "desc": "Unix rm(1) command that can restore deleted files"
+  },
+  {
+    "name": "gomuks",
+    "desc": "A terminal based Matrix client written in Go"
+  },
+  {
+    "name": "gonzo",
+    "desc": "The Go based TUI log analysis tool"
+  },
+  {
+    "name": "google-workspace-cli",
+    "desc": "One CLI for all of Google Workspace"
+  },
+  {
+    "name": "goose",
+    "desc": "A database migration tool written in Go"
+  },
+  {
+    "name": "gopass",
+    "desc": "The enhanced unix password manager for teams"
+  },
+  {
+    "name": "gorae",
+    "desc": "A TUI librarian for PDFs and EPUBs"
+  },
+  {
+    "name": "gotip",
+    "desc": "A TUI application for interactively selecting and running Go tests"
+  },
+  {
+    "name": "goto",
+    "desc": "SSH manager for easy server access"
+  },
+  {
+    "name": "gotop",
+    "desc": "A terminal-based graphical activity monitor written in Go"
+  },
+  {
+    "name": "gotp",
+    "desc": "A CLI to manage and generate Time-based One Time Password"
+  },
+  {
+    "name": "gotz",
+    "desc": "A simple CLI timezone info tool"
+  },
+  {
+    "name": "gowall",
+    "desc": "A CLI tool to convert an image to any color-scheme"
+  },
+  {
+    "name": "gpg-tui",
+    "desc": "A terminal user interface for GPG"
+  },
+  {
+    "name": "gping",
+    "desc": "Ping, but with a graph"
+  },
+  {
+    "name": "gpterminator",
+    "desc": "A TUI for OpenAI's ChatGPT"
+  },
+  {
+    "name": "gptop",
+    "desc": "A TUI GPU monitor with support for both Apple Silicon and NVIDIA GPUs"
+  },
+  {
+    "name": "grex",
+    "desc": "generate regular expressions from user-provided test cases"
+  },
+  {
+    "name": "gri",
+    "desc": "manage git/gerrit change requests in the terminal"
+  },
+  {
+    "name": "gruyere",
+    "desc": "A tiny (and pretty) program for viewing + killing listening ports"
+  },
+  {
+    "name": "grv",
+    "desc": "A Git Repository Viewer"
+  },
+  {
+    "name": "gtop",
+    "desc": "System monitoring dashboard for terminal"
+  },
+  {
+    "name": "gtrash",
+    "desc": "A featureful trash CLI manager"
+  },
+  {
+    "name": "gtt",
+    "desc": "A TUI for Google Translate, ChatGPT, DeepL and other AI services"
+  },
+  {
+    "name": "gurk",
+    "desc": "Signal Messenger client for terminal"
+  },
+  {
+    "name": "hackernews-tui",
+    "desc": "A Terminal UI (TUI) to browse Hacker News"
+  },
+  {
+    "name": "haiti",
+    "desc": "A CLI to that identifies various hash types"
+  },
+  {
+    "name": "halp",
+    "desc": "A CLI tool to get help with CLI tools"
+  },
+  {
+    "name": "handler",
+    "desc": "A2A Protocol client and developer toolkit"
+  },
+  {
+    "name": "hapless",
+    "desc": "Run and manage background processes"
+  },
+  {
+    "name": "hardcover-tui",
+    "desc": "An unofficial terminal user interface (TUI) client for Hardcover.app"
+  },
+  {
+    "name": "harlequin",
+    "desc": "The SQL IDE for Your Terminal"
+  },
+  {
+    "name": "has",
+    "desc": "Checks presence of various CLI tools and their versions on the path"
+  },
+  {
+    "name": "hashcat",
+    "desc": "World's fastest and most advanced password recovery utility"
+  },
+  {
+    "name": "havn",
+    "desc": "A fast configurable port scanner with reasonable defaults"
+  },
+  {
+    "name": "hazelnut",
+    "desc": "A terminal based automated file organizer inspired by Hazel"
+  },
+  {
+    "name": "hdf5_ui",
+    "desc": "A TUI for inspection of HDF5 files"
+  },
+  {
+    "name": "heh",
+    "desc": "A terminal UI to edit bytes by the nibble"
+  },
+  {
+    "name": "helix",
+    "desc": "A post-modern text editor"
+  },
+  {
+    "name": "heretek",
+    "desc": "Yet Another GDB TUI Frontend"
+  },
+  {
+    "name": "hevi",
+    "desc": "A hex viewer"
+  },
+  {
+    "name": "hexabyte",
+    "desc": "A modern, modular, and robust TUI hex editor"
+  },
+  {
+    "name": "hexhog",
+    "desc": "A configurable hex viewer/editor"
+  },
+  {
+    "name": "hexowl",
+    "desc": "Lightweight, flexible programmer's calculator with variables and functions"
+  },
+  {
+    "name": "hexpatch",
+    "desc": "A binary patcher and editor with a terminal user interface"
+  },
+  {
+    "name": "hexyl",
+    "desc": "A rust based command-line hex viewer"
+  },
+  {
+    "name": "hf",
+    "desc": "Cross-platform hidden file library and utility"
+  },
+  {
+    "name": "hike",
+    "desc": "A Markdown browser for the terminal"
+  },
+  {
+    "name": "himalaya",
+    "desc": "A CLI to manage emails"
+  },
+  {
+    "name": "hishtory",
+    "desc": "Your shell history: synced, queryable, and in context"
+  },
+  {
+    "name": "hl",
+    "desc": "A fast and powerful log viewer and processor"
+  },
+  {
+    "name": "hledger",
+    "desc": "Fast, friendly, robust plain text accounting software"
+  },
+  {
+    "name": "hledger-ui",
+    "desc": "Fast, friendly, robust plain text accounting software (TUI version)"
+  },
+  {
+    "name": "hnterm",
+    "desc": "Hacker News in the terminal"
+  },
+  {
+    "name": "hoard",
+    "desc": "A CLI command organizer tool to hoard all your precious commands"
+  },
+  {
+    "name": "hostctl",
+    "desc": "A CLI tool to manage /etc/hosts like a pro"
+  },
+  {
+    "name": "hours",
+    "desc": "no-frills time tracking toolkit for the command line"
+  },
+  {
+    "name": "hstr",
+    "desc": "A bash and zsh shell history suggestion box"
+  },
+  {
+    "name": "htop",
+    "desc": "An interactive process viewer"
+  },
+  {
+    "name": "httm",
+    "desc": "Interactive, file-level Time Machine-like tool for ZFS/btrfs/nilfs2"
+  },
+  {
+    "name": "httplab",
+    "desc": "Inspect HTTP requests and mock their responses in the terminal"
+  },
+  {
+    "name": "httpmonitor",
+    "desc": "A small TUI application to monitor a single or multiple targets"
+  },
+  {
+    "name": "httpstat",
+    "desc": "Visualizes curl(1) statistics in a way of beauty and clarity"
+  },
+  {
+    "name": "httpyac",
+    "desc": "A command line interface to execute *.http, *.rest files"
+  },
+  {
+    "name": "humble-explorer",
+    "desc": "cross-platform, command-line Bluetooth Low Energy scanner"
+  },
+  {
+    "name": "hurl",
+    "desc": "Run and test HTTP requests with plain text"
+  },
+  {
+    "name": "hwatch",
+    "desc": "An alternative watch command"
+  },
+  {
+    "name": "hwinfo-tui",
+    "desc": "A terminal visualization tool for monitoring real-time hardware sensor data"
+  },
+  {
+    "name": "hygg",
+    "desc": "Minimalistic Vim-like TUI document reader"
+  },
+  {
+    "name": "hyperfine",
+    "desc": "A command-line benchmarking tool"
+  },
+  {
+    "name": "iamb",
+    "desc": "A matrix client for vim addicts"
+  },
+  {
+    "name": "ibtop",
+    "desc": "Real-time terminal monitor for InfiniBand networks"
+  },
+  {
+    "name": "igrep",
+    "desc": "Interactive Grep"
+  },
+  {
+    "name": "imgcat",
+    "desc": "Display images and gifs in your terminal"
+  },
+  {
+    "name": "impala",
+    "desc": "TUI for managing WiFi on Linux"
+  },
+  {
+    "name": "incplot",
+    "desc": "A CLI tool for drawing great looking plots in the terminal"
+  },
+  {
+    "name": "inspect-cert-chain",
+    "desc": "Inspect and debug TLS certificate chains"
+  },
+  {
+    "name": "intelli-shell",
+    "desc": "Like IntelliSense, but for shells"
+  },
+  {
+    "name": "intentrace",
+    "desc": "A better strace(1) for everyone"
+  },
+  {
+    "name": "intermodal",
+    "desc": "A 40' shipping container for the Internet"
+  },
+  {
+    "name": "irssi",
+    "desc": "A well known cross-platform and famous IRC client"
+  },
+  {
+    "name": "isd",
+    "desc": "A keyboard-focused, highly customizable systemd units TUI"
+  },
+  {
+    "name": "jaq",
+    "desc": "A jq clone focused on correctness, speed, and simplicity"
+  },
+  {
+    "name": "jc",
+    "desc": "A tool convert CLI output, files & strings to JSON/YAML"
+  },
+  {
+    "name": "jellex",
+    "desc": "A TUI to filter JSON and JSON Lines data with Python syntax"
+  },
+  {
+    "name": "jiq",
+    "desc": "Interactive JSON query tool with real-time output and AI assistance"
+  },
+  {
+    "name": "jira-cli",
+    "desc": "Interact with Jira in the Terminal with Jira CLI"
+  },
+  {
+    "name": "jiratui",
+    "desc": "Manage JIRA issues directly from the terminal"
+  },
+  {
+    "name": "jjj",
+    "desc": "A TUI interface for Jujutsu VCS"
+  },
+  {
+    "name": "jjui",
+    "desc": "A terminal user interface for working with Jujutsu"
+  },
+  {
+    "name": "jless",
+    "desc": "A command-line JSON viewer"
+  },
+  {
+    "name": "jnv",
+    "desc": "Interactive JSON filter using jq"
+  },
+  {
+    "name": "jocalsend",
+    "desc": "A TUI file-sharing tool based on the LocalSend protocol"
+  },
+  {
+    "name": "jolt",
+    "desc": "A beautiful TUI battery and energy monitor for your terminal"
+  },
+  {
+    "name": "joshuto",
+    "desc": "ranger-like terminal file manager written in Rust"
+  },
+  {
+    "name": "jq",
+    "desc": "Command-line JSON processor"
+  },
+  {
+    "name": "jql",
+    "desc": "A JSON Query Language CLI tool"
+  },
+  {
+    "name": "jqp",
+    "desc": "A TUI playground to experiment with jq"
+  },
+  {
+    "name": "jrnl",
+    "desc": "Collect your thoughts and notes without leaving the command line"
+  },
+  {
+    "name": "judo",
+    "desc": "A multi-database TUI for todo lists"
+  },
+  {
+    "name": "jujutsu",
+    "desc": "A Git-compatible VCS that is both simple and powerful"
+  },
+  {
+    "name": "just",
+    "desc": "Just a command runner"
+  },
+  {
+    "name": "jwt-ui",
+    "desc": "A CLI and TUI for decoding/encoding JSON Web Tokens"
+  },
+  {
+    "name": "k9s",
+    "desc": "Kubernetes CLI and TUI To Manage Your Clusters In Style"
+  },
+  {
+    "name": "kakoune",
+    "desc": "A modern selection-based modal text editor"
+  },
+  {
+    "name": "kalker",
+    "desc": "A scientific terminal calculator with math syntax"
+  },
+  {
+    "name": "kanban-tui",
+    "desc": "A customizable task manager in the terminal"
+  },
+  {
+    "name": "kanha",
+    "desc": "A web-app pentesting suite in Rust"
+  },
+  {
+    "name": "kaskade",
+    "desc": "A text user interface (TUI) for Apache Kafka"
+  },
+  {
+    "name": "kat",
+    "desc": "A TUI and rule-based rendering engine for Kubernetes manifests"
+  },
+  {
+    "name": "kb",
+    "desc": "A minimalist knowledge base manager"
+  },
+  {
+    "name": "kbt",
+    "desc": "A keyboard tester in terminal"
+  },
+  {
+    "name": "kdash",
+    "desc": "A simple and fast dashboard for Kubernetes"
+  },
+  {
+    "name": "keep-alive",
+    "desc": "A lightweight, cross-platform utility to prevent your system from sleeping"
+  },
+  {
+    "name": "keyb",
+    "desc": "Create and view custom hotkey cheatsheets in the terminal"
+  },
+  {
+    "name": "khal",
+    "desc": "A standards based CLI and terminal calendar program"
+  },
+  {
+    "name": "kibi",
+    "desc": "A text editor in less than 1024 lines of code, written in Rust"
+  },
+  {
+    "name": "kl",
+    "desc": "An interactive Kubernetes log viewer for your terminal"
+  },
+  {
+    "name": "kmon",
+    "desc": "Linux Kernel Manager and Activity Monitor"
+  },
+  {
+    "name": "koji",
+    "desc": "An interactive CLI for creating conventional commits"
+  },
+  {
+    "name": "kondo",
+    "desc": "Cleans node_modules, target, build, and friends from your projects"
+  },
+  {
+    "name": "kplay",
+    "desc": "Inspect messages in a Kafka topic in a simple and deliberate manner"
+  },
+  {
+    "name": "ktea",
+    "desc": "An Apache Kafka TUI client"
+  },
+  {
+    "name": "ktool",
+    "desc": "A TUI Mach-O/ObjC analysis and editing toolkit in the terminal"
+  },
+  {
+    "name": "ktop",
+    "desc": "A top-like tool for your Kubernetes clusters"
+  },
+  {
+    "name": "kubecolor",
+    "desc": "Colorize your kubectl output"
+  },
+  {
+    "name": "kupo",
+    "desc": "A terminal file manager / browser, kupo"
+  },
+  {
+    "name": "kure",
+    "desc": "A CLI password manager with sessions"
+  },
+  {
+    "name": "kyanos",
+    "desc": "A simple & powerful eBPF-based network issue, analysis and tracing tool"
+  },
+  {
+    "name": "kyma",
+    "desc": "A terminal-based presentation tool with smooth animated transitions"
+  },
+  {
+    "name": "labcoat",
+    "desc": "NixOS system deployment TUI"
+  },
+  {
+    "name": "lazycelery",
+    "desc": "A TUI for monitoring and managing Celery workers and tasks"
+  },
+  {
+    "name": "lazycut",
+    "desc": "A simple terminal UI for video trimming"
+  },
+  {
+    "name": "lazydocker",
+    "desc": "The lazier way to manage everything docker"
+  },
+  {
+    "name": "lazygit",
+    "desc": "Simple terminal UI for git commands"
+  },
+  {
+    "name": "lazyjj",
+    "desc": "A TUI for Jujutsu / jj"
+  },
+  {
+    "name": "lazyjournal",
+    "desc": "A terminal user interface for journalctl"
+  },
+  {
+    "name": "lazykiq",
+    "desc": "A rich terminal UI for Sidekiq"
+  },
+  {
+    "name": "lazynpm",
+    "desc": "A simple TUI for npm commands"
+  },
+  {
+    "name": "lazysql",
+    "desc": "A cross-platform TUI database management tool"
+  },
+  {
+    "name": "lazyssh",
+    "desc": "A terminal-based SSH manager"
+  },
+  {
+    "name": "lazyworktree",
+    "desc": "Effortless Git worktree management for the terminal"
+  },
+  {
+    "name": "lemmeknow",
+    "desc": "The fastest way to identify anything"
+  },
+  {
+    "name": "lemurs",
+    "desc": "A customizable TUI display/login manager written in Rust"
+  },
+  {
+    "name": "lexy",
+    "desc": "A CLI for reading Learn X in Y Minutes directly into your terminal"
+  },
+  {
+    "name": "lf",
+    "desc": "A terminal file manager which 'lists files'"
+  },
+  {
+    "name": "links",
+    "desc": "A fast and lightweight web browser running in both graphics and text mode"
+  },
+  {
+    "name": "lla",
+    "desc": "A blazing fast ls replacement with superpowers"
+  },
+  {
+    "name": "lnav",
+    "desc": "An ncurses-based log file viewer for the terminal"
+  },
+  {
+    "name": "lnko",
+    "desc": "Simple stow-like dotfile linker"
+  },
+  {
+    "name": "lobtui",
+    "desc": "A TUI for lobste.rs website"
+  },
+  {
+    "name": "loggo",
+    "desc": "A powerful terminal app for structured log streaming"
+  },
+  {
+    "name": "logmerger",
+    "desc": "A utility to view multiple log files with merged timeline"
+  },
+  {
+    "name": "logria",
+    "desc": "A powerful CLI tool that puts log aggregation at your fingertips"
+  },
+  {
+    "name": "logshark",
+    "desc": "A CLI / TUI debugger for JSON logs"
+  },
+  {
+    "name": "logss",
+    "desc": "A simple cli for logs splitting"
+  },
+  {
+    "name": "lsd",
+    "desc": "lsdeluxe, the next gen ls command in Rust"
+  },
+  {
+    "name": "lsix",
+    "desc": "like 'ls', but for sixel images"
+  },
+  {
+    "name": "lsr",
+    "desc": "Basically ls but readable"
+  },
+  {
+    "name": "lssh",
+    "desc": "A TUI list select SSH/SCP/SFTP client tools"
+  },
+  {
+    "name": "lstr",
+    "desc": "A fast, minimalist directory tree viewer"
+  },
+  {
+    "name": "lue",
+    "desc": "A TUI ebook reader with Text-to-Speech (TTS)"
+  },
+  {
+    "name": "lumon",
+    "desc": "The work is mysterious and important..."
+  },
+  {
+    "name": "ly",
+    "desc": "A lightweight TUI (ncurses-like) display manager"
+  },
+  {
+    "name": "lychee",
+    "desc": "A fast, async link checker written in Rust"
+  },
+  {
+    "name": "lyn",
+    "desc": "Get the weather delivered to your command-line"
+  },
+  {
+    "name": "lynx",
+    "desc": "A TUI based web browser"
+  },
+  {
+    "name": "macchina",
+    "desc": "Fast, minimal and customizable system information frontend"
+  },
+  {
+    "name": "macmon",
+    "desc": "Sudoless performance monitoring for Apple Silicon processors"
+  },
+  {
+    "name": "mandown",
+    "desc": "man-page inspired Markdown viewer"
+  },
+  {
+    "name": "mani",
+    "desc": "A CLI tool to help you manage multiple repositories"
+  },
+  {
+    "name": "manly",
+    "desc": "A TUI for viewing man pages in the terminal"
+  },
+  {
+    "name": "mapscii",
+    "desc": "The whole world in your console"
+  },
+  {
+    "name": "marchat",
+    "desc": "A lightweight realtime terminal chat client and server with E2E support"
+  },
+  {
+    "name": "mastui",
+    "desc": "A Modern Mastodon TUI Client"
+  },
+  {
+    "name": "mc",
+    "desc": "Midnight Commander, a feature-rich visual file manager"
+  },
+  {
+    "name": "mcat",
+    "desc": "Parse, convert & preview images, videos & markdown in your terminal"
+  },
+  {
+    "name": "mcdu",
+    "desc": "A modern disk usage analyzer & developer cleanup tool with a TUI"
+  },
+  {
+    "name": "mcp-probe",
+    "desc": "Advanced MCP Protocol Debugger & Interactive TUI"
+  },
+  {
+    "name": "mdcat",
+    "desc": "fancy cat for markdown"
+  },
+  {
+    "name": "mdns-scanner",
+    "desc": "Scan a network and create a list of IPs and associated hostnames"
+  },
+  {
+    "name": "mdp",
+    "desc": "A command-line based markdown presentation tool"
+  },
+  {
+    "name": "mdtt",
+    "desc": "Markdown Table Editor TUI"
+  },
+  {
+    "name": "meli",
+    "desc": "configurable and extensible terminal email client"
+  },
+  {
+    "name": "menyoki",
+    "desc": "Screenshot/cast and perform ImageOps on the command line"
+  },
+  {
+    "name": "mergiraf",
+    "desc": "A syntax-aware Git merge conflict resolver"
+  },
+  {
+    "name": "meteor",
+    "desc": "A highly configurable CLI tool for writing conventional commits"
+  },
+  {
+    "name": "micasa",
+    "desc": "A terminal UI for tracking everything about your home"
+  },
+  {
+    "name": "micro",
+    "desc": "A modern and intuitive terminal-based text editor"
+  },
+  {
+    "name": "miller",
+    "desc": "an all in one swiss army knife for data processing"
+  },
+  {
+    "name": "mise",
+    "desc": "The front-end to your dev env"
+  },
+  {
+    "name": "mistral-vibe-cli",
+    "desc": "A Minimal CLI coding agent by Mistral"
+  },
+  {
+    "name": "mitmproxy",
+    "desc": "A TLS/SSL-capable interception HTTP proxy"
+  },
+  {
+    "name": "mlbt",
+    "desc": "A TUI interface for the MLB Statcast API"
+  },
+  {
+    "name": "moar",
+    "desc": "the nice pager, designed to just do the right thing"
+  },
+  {
+    "name": "moc",
+    "desc": "A music player with a terminal user interface (TUI)"
+  },
+  {
+    "name": "models",
+    "desc": "A fast CLI and TUI for browsing AI models and coding agents"
+  },
+  {
+    "name": "moe",
+    "desc": "A command line Nim based editor inspired by Vim"
+  },
+  {
+    "name": "mole",
+    "desc": "Deep clean and optimize your Mac"
+  },
+  {
+    "name": "moltbook-tui",
+    "desc": "A TUI client for Moltbook, the social network for AI Agents"
+  },
+  {
+    "name": "moneyterm",
+    "desc": "TUI expense and budget tracker"
+  },
+  {
+    "name": "monitui",
+    "desc": "A delightfully minimal TUI for wrangling Hyprland monitors"
+  },
+  {
+    "name": "monolith",
+    "desc": "A CLI tool for saving complete web pages as a single HTML file"
+  },
+  {
+    "name": "mop",
+    "desc": "stock market tracker for hackers"
+  },
+  {
+    "name": "motus",
+    "desc": "Dead simple password generator"
+  },
+  {
+    "name": "mprocs",
+    "desc": "Run multiple commands in parallel"
+  },
+  {
+    "name": "mq",
+    "desc": "jq-like command-line tool for markdown processing"
+  },
+  {
+    "name": "mqttui",
+    "desc": "A TUI tool to publish/subscribe MQTT messages from the terminal"
+  },
+  {
+    "name": "msgvault",
+    "desc": "Archive a lifetime of email with analytics and search entirely offline"
+  },
+  {
+    "name": "mtr",
+    "desc": "A network diagnostics tool"
+  },
+  {
+    "name": "mufetch",
+    "desc": "neofetch-style CLI for music"
+  },
+  {
+    "name": "mult",
+    "desc": "Run a command multiple times and glance at the outputs"
+  },
+  {
+    "name": "musikcube",
+    "desc": "A cross-platform terminal-based music player"
+  },
+  {
+    "name": "nap",
+    "desc": "Code snippets in your terminal"
+  },
+  {
+    "name": "navi",
+    "desc": "An interactive cheatsheet tool for the command line"
+  },
+  {
+    "name": "ncdu",
+    "desc": "A ncurses based disk usage analyzer"
+  },
+  {
+    "name": "ncspot",
+    "desc": "A cross-platform ncurses Spotify client"
+  },
+  {
+    "name": "needs",
+    "desc": "checks if bin(s) are installed, oh and the version too"
+  },
+  {
+    "name": "nemu",
+    "desc": "ncurses-based TUI for QEMU"
+  },
+  {
+    "name": "neofetch",
+    "desc": "A command-line system information tool"
+  },
+  {
+    "name": "neomutt",
+    "desc": "A command line mail reader based on mutt"
+  },
+  {
+    "name": "neoss",
+    "desc": "User-friendly and detailed socket statistics with a TUI"
+  },
+  {
+    "name": "neovim",
+    "desc": "Hyperextensible Vim-based text editor"
+  },
+  {
+    "name": "nerdlog",
+    "desc": "A fast, remote-first, multi-host TUI log viewer"
+  },
+  {
+    "name": "nethogs",
+    "desc": "A linux 'net top' tool"
+  },
+  {
+    "name": "netop",
+    "desc": "A network topology visualizer"
+  },
+  {
+    "name": "netscanner",
+    "desc": "A network scanning tool"
+  },
+  {
+    "name": "netshow",
+    "desc": "An interactive, process-aware network monitoring for your terminal"
+  },
+  {
+    "name": "newsboat",
+    "desc": "An open-source RSS/Atom feed reader for text terminals"
+  },
+  {
+    "name": "nexus",
+    "desc": "A terminal-based HTTP client for API testing"
+  },
+  {
+    "name": "nkt",
+    "desc": "Note taking in the terminal"
+  },
+  {
+    "name": "nmail",
+    "desc": "Terminal email client for Linux and macOS"
+  },
+  {
+    "name": "nnn",
+    "desc": "The missing terminal file manager for X"
+  },
+  {
+    "name": "nomino",
+    "desc": "Batch rename utility for developers"
+  },
+  {
+    "name": "noping",
+    "desc": "A C library to generate ICMP echo requests with a visualization"
+  },
+  {
+    "name": "notox",
+    "desc": "No toxic names anymore"
+  },
+  {
+    "name": "nping",
+    "desc": "A TUI concurrent ping tool developed in Rust"
+  },
+  {
+    "name": "ntop",
+    "desc": "htop-like system-monitor for windows"
+  },
+  {
+    "name": "numbat",
+    "desc": "high precision scientific calculator with full support for physical units"
+  },
+  {
+    "name": "nvitop",
+    "desc": "An interactive NVIDIA-GPU process viewer and beyond"
+  },
+  {
+    "name": "nvrs",
+    "desc": "Fast new version checker for software releases"
+  },
+  {
+    "name": "nvtop",
+    "desc": "NVIDIA GPUs htop like monitoring tool"
+  },
+  {
+    "name": "oatmeal",
+    "desc": "A TUI to chat with LLMs and direct integrations with your favourite editors"
+  },
+  {
+    "name": "octocov",
+    "desc": "A toolkit for collecting code metrics"
+  },
+  {
+    "name": "octosql",
+    "desc": "A CLI tool which lets you query a plethora of databases"
+  },
+  {
+    "name": "octotype",
+    "desc": "A typing trainer for your terminal"
+  },
+  {
+    "name": "oeis-tui",
+    "desc": "A TUI and CLI for exploring the On-Line Encyclopedia of Integer Sequences"
+  },
+  {
+    "name": "offpunk",
+    "desc": "An offline-first command-line browser"
+  },
+  {
+    "name": "oha",
+    "desc": "A tiny TUI program that sends some load to a web application"
+  },
+  {
+    "name": "ollama",
+    "desc": "Get up and running with large language models locally"
+  },
+  {
+    "name": "omm",
+    "desc": "A keyboard-driven task manager for the terminal"
+  },
+  {
+    "name": "omp-manager",
+    "desc": "A TUI that sets up Oh My Posh from scratch"
+  },
+  {
+    "name": "onefetch",
+    "desc": "A command-line Git information tool"
+  },
+  {
+    "name": "opamui",
+    "desc": "A TUI for browsing and searching OCaml opam packages"
+  },
+  {
+    "name": "openapi-tui",
+    "desc": "Browse and run APIs defined with OpenAPI v3.0 in the TUI"
+  },
+  {
+    "name": "openclaw",
+    "desc": "A self-hosted personal AI assistant with a CLI / TUI control surface"
+  },
+  {
+    "name": "opencubicplayer",
+    "desc": "a text-based audio player with some few graphical views"
+  },
+  {
+    "name": "oq",
+    "desc": "A terminal-based OpenAPI Spec (OAS) viewer"
+  },
+  {
+    "name": "orbiton",
+    "desc": "A terminal-based text editor and a minimalistic IDE"
+  },
+  {
+    "name": "oryx",
+    "desc": "A TUI for sniffing network traffic using eBPF on Linux"
+  },
+  {
+    "name": "osintui",
+    "desc": "Open Source Intelligence Terminal User Interface"
+  },
+  {
+    "name": "oterm",
+    "desc": "A text-based terminal client for ollama"
+  },
+  {
+    "name": "otree",
+    "desc": "A tool to view objects (JSON/YAML/TOML) in a TUI tree widget"
+  },
+  {
+    "name": "otti",
+    "desc": "one-time TUI password manager for the terminal"
+  },
+  {
+    "name": "ouch",
+    "desc": "Painless compression and decompression in the terminal"
+  },
+  {
+    "name": "outside",
+    "desc": "A multi-purpose weather client for your terminal"
+  },
+  {
+    "name": "ov",
+    "desc": "A feature rich terminal-based pager"
+  },
+  {
+    "name": "ox",
+    "desc": "A Rust text editor that runs in your terminal"
+  },
+  {
+    "name": "oxker",
+    "desc": "A simple TUI to view & control docker containers"
+  },
+  {
+    "name": "oyo",
+    "desc": "A step-through diff viewer"
+  },
+  {
+    "name": "packemon",
+    "desc": "A TUI for generating packets of arbitrary input and monitoring packets"
+  },
+  {
+    "name": "pacsea",
+    "desc": "Fast TUI for searching, inspecting, and queueing pacman/AUR packages"
+  },
+  {
+    "name": "pacseek",
+    "desc": "A TUI for searching and installing Arch Linux packages"
+  },
+  {
+    "name": "pandoc",
+    "desc": "a universal markup converter"
+  },
+  {
+    "name": "papis",
+    "desc": "A powerful and highly extensible CLI document and bibliography manager"
+  },
+  {
+    "name": "para-cada",
+    "desc": "Executes your command for each file selected using glob expression(s)"
+  },
+  {
+    "name": "parllama",
+    "desc": "TUI for ollama and other LLM providers"
+  },
+  {
+    "name": "parqeye",
+    "desc": "Peek inside Parquet files right from your terminal"
+  },
+  {
+    "name": "parqv",
+    "desc": "A TUI for visualizing and analyzing files with multiple formats"
+  },
+  {
+    "name": "pass",
+    "desc": "the standard unix password manager"
+  },
+  {
+    "name": "pass-cli",
+    "desc": "A secure, cross-platform, command-line password manager"
+  },
+  {
+    "name": "passepartui",
+    "desc": "A TUI for pass"
+  },
+  {
+    "name": "pastel",
+    "desc": "Generate, analyze, convert and manipulate colors"
+  },
+  {
+    "name": "patat",
+    "desc": "Terminal-based presentations using Pandoc"
+  },
+  {
+    "name": "patch-hub",
+    "desc": "TUI for lore.kernel.org"
+  },
+  {
+    "name": "pathos",
+    "desc": "A terminal interface for editing and managing PATH environment variables"
+  },
+  {
+    "name": "pctrl",
+    "desc": "A terminal-based process controller"
+  },
+  {
+    "name": "pdfgrep",
+    "desc": "A command line utility to search text in PDF files"
+  },
+  {
+    "name": "pdu",
+    "desc": "Highly parallelized, blazing fast directory tree analyzer"
+  },
+  {
+    "name": "peco",
+    "desc": "A simplistic interactive filtering tool"
+  },
+  {
+    "name": "peplum",
+    "desc": "The TUI PEP lookup manager for your terminal"
+  },
+  {
+    "name": "perch",
+    "desc": "A beautiful terminal social client for Mastodon and Bluesky"
+  },
+  {
+    "name": "pet",
+    "desc": "Simple command-line snippet manager"
+  },
+  {
+    "name": "pgcli",
+    "desc": "A postgres CLI with autocompletion and syntax highlighting"
+  },
+  {
+    "name": "pgtree",
+    "desc": "Unix process hierarchy tree for specific processes"
+  },
+  {
+    "name": "phetch",
+    "desc": "A terminal client designed to help you quickly navigate the gophersphere"
+  },
+  {
+    "name": "pik",
+    "desc": "A TUI for interactively stopping processes"
+  },
+  {
+    "name": "pikpaktui",
+    "desc": "A TUI and CLI client for PikPak cloud storage"
+  },
+  {
+    "name": "pillager",
+    "desc": "Pillage filesystems for sensitive information"
+  },
+  {
+    "name": "pingtop",
+    "desc": "Ping multiple servers and show the result in a top like terminal UI"
+  },
+  {
+    "name": "pipeform",
+    "desc": "A TUI for Terraform runtime progress"
+  },
+  {
+    "name": "pkgtop",
+    "desc": "An interactive linux package manager & resource monitor"
+  },
+  {
+    "name": "planor",
+    "desc": "A TUI client for cloud services for aws, vultr, heroku"
+  },
+  {
+    "name": "pls",
+    "desc": "A prettier and powerful ls(1) for the pros"
+  },
+  {
+    "name": "pocker",
+    "desc": "A TUI tool for Docker"
+  },
+  {
+    "name": "podliner",
+    "desc": "Podcasts in any terminal. Fast, clean, offline"
+  },
+  {
+    "name": "pomo",
+    "desc": "A terminal Pomodoro Timer"
+  },
+  {
+    "name": "pop",
+    "desc": "Send emails from your terminal"
+  },
+  {
+    "name": "portal",
+    "desc": "A quick and easy command-line file transfer utility"
+  },
+  {
+    "name": "posting",
+    "desc": "A powerful HTTP client that lives in your terminal"
+  },
+  {
+    "name": "pproftui",
+    "desc": "A terminal-based diagnostic tool for Go pprof data"
+  },
+  {
+    "name": "pqviewer",
+    "desc": "View Apache Parquet Files In Your Terminal"
+  },
+  {
+    "name": "presenterm",
+    "desc": "A TUI markdown terminal slideshow tool"
+  },
+  {
+    "name": "process-compose",
+    "desc": "A scheduler and orchestrator to manage non-containerized applications"
+  },
+  {
+    "name": "procmux",
+    "desc": "A terminal multiplexer for processes"
+  },
+  {
+    "name": "procs",
+    "desc": "A modern replacement for ps written in Rust"
+  },
+  {
+    "name": "projectable",
+    "desc": "A terminal-based project manager"
+  },
+  {
+    "name": "prs",
+    "desc": "Stay updated on PRs without leaving the terminal"
+  },
+  {
+    "name": "pspg",
+    "desc": "A UNIX pager optimized for tabular data"
+  },
+  {
+    "name": "pueue",
+    "desc": "Manage your shell commands"
+  },
+  {
+    "name": "puffin",
+    "desc": "A beautiful terminal dashboard for hledger"
+  },
+  {
+    "name": "pug",
+    "desc": "Drive terraform at terminal velocity"
+  },
+  {
+    "name": "pumas",
+    "desc": "Power Usage Monitor for Apple Silicon"
+  },
+  {
+    "name": "pvetui",
+    "desc": "A Terminal UI for Proxmox VE"
+  },
+  {
+    "name": "pvw",
+    "desc": "A terminal-based (TUI) port viewer in Go"
+  },
+  {
+    "name": "pwdsafety",
+    "desc": "A command line tool checking password safety"
+  },
+  {
+    "name": "pygitzen",
+    "desc": "A python native terminal based Git client"
+  },
+  {
+    "name": "pysentation",
+    "desc": "TUI for displaying Python presentations"
+  },
+  {
+    "name": "qman",
+    "desc": "A full-featured man page viewer for our terminals"
+  },
+  {
+    "name": "qmassa",
+    "desc": "Terminal-based tool for displaying GPUs usage stats on Linux"
+  },
+  {
+    "name": "qo",
+    "desc": "An interactive minimalist TUI to query JSON, CSV, and TSV using SQL"
+  },
+  {
+    "name": "qq",
+    "desc": "A jq inspired interoperable config format transcoder with interactive querying"
+  },
+  {
+    "name": "qrc",
+    "desc": "A QR code generator for text terminals"
+  },
+  {
+    "name": "qrtool",
+    "desc": "A utility for encoding or decoding QR codes"
+  },
+  {
+    "name": "qsv",
+    "desc": "Blazing-fast CSV data-wrangling toolkit"
+  },
+  {
+    "name": "radare2",
+    "desc": "unix-like reverse engineering framework and command-line toolset"
+  },
+  {
+    "name": "rainfrog",
+    "desc": "A database management TUI for postgres"
+  },
+  {
+    "name": "ralph-tui",
+    "desc": "A terminal UI for orchestrating AI coding agents"
+  },
+  {
+    "name": "ranger",
+    "desc": "A vim-inspired file manager for the console"
+  },
+  {
+    "name": "rclone",
+    "desc": "rsync for cloud storage"
+  },
+  {
+    "name": "reader",
+    "desc": "Readability for the command line"
+  },
+  {
+    "name": "recoverpy",
+    "desc": "A TUI to interactively recover overwritten or deleted data"
+  },
+  {
+    "name": "reddix",
+    "desc": "Reddit, refined for the terminal"
+  },
+  {
+    "name": "redu",
+    "desc": "ncdu for your restic repository"
+  },
+  {
+    "name": "regname",
+    "desc": "Mass renamer TUI written in Rust"
+  },
+  {
+    "name": "renux",
+    "desc": "A terminal-based bulk file renamer with a TUI"
+  },
+  {
+    "name": "repgrep",
+    "desc": "An interactive replacer for ripgrep"
+  },
+  {
+    "name": "resend-cli",
+    "desc": "The official CLI for Resend"
+  },
+  {
+    "name": "resterm",
+    "desc": "A TUI REST, GraphQL, gRPC, WebSocket and SSE client"
+  },
+  {
+    "name": "restic",
+    "desc": "Fast, secure, efficient backup program"
+  },
+  {
+    "name": "resto",
+    "desc": "Send pretty HTTP & API requests with TUI"
+  },
+  {
+    "name": "rexi",
+    "desc": "A terminal UI for regex testing"
+  },
+  {
+    "name": "rga",
+    "desc": "Ripgrep, but can also search in docs, PDFs, E-Books, zip, tar.gz"
+  },
+  {
+    "name": "rgx",
+    "desc": "A terminal regex tester with real-time matching and multi-engine support"
+  },
+  {
+    "name": "rhit",
+    "desc": "A nginx log explorer"
+  },
+  {
+    "name": "riff",
+    "desc": "A diff filter highlighting which line parts have changed"
+  },
+  {
+    "name": "ripgrep",
+    "desc": "A recursive directory search tool using regex patterns"
+  },
+  {
+    "name": "rizin",
+    "desc": "open source reverse engineering tool based on radare2"
+  },
+  {
+    "name": "roumon",
+    "desc": "A universal goroutine monitor with a TUI"
+  },
+  {
+    "name": "rovr",
+    "desc": "A post-modern terminal file manager"
+  },
+  {
+    "name": "rssnix",
+    "desc": "filesystem-based rss/atom/json feed fetcher and reader"
+  },
+  {
+    "name": "rsync",
+    "desc": "A fast and extraordinarily versatile file copying tool"
+  },
+  {
+    "name": "rsyncy",
+    "desc": "A status/progress bar for rsync"
+  },
+  {
+    "name": "rucola",
+    "desc": "A terminal based markdown note manager"
+  },
+  {
+    "name": "rum",
+    "desc": "A TUI to list, search and run package.json scripts"
+  },
+  {
+    "name": "runal",
+    "desc": "A creative coding environment for the terminal"
+  },
+  {
+    "name": "rusticon",
+    "desc": "A mouse driven SVG favicon editor for your terminal"
+  },
+  {
+    "name": "rustnet",
+    "desc": "A cross-platform network monitoring TUI tool"
+  },
+  {
+    "name": "rustormy",
+    "desc": "Minimal neofetch-like weather CLI"
+  },
+  {
+    "name": "rustscan",
+    "desc": "The Modern Port Scanner"
+  },
+  {
+    "name": "s3scanner",
+    "desc": "A tool to scan for misconfigured S3 buckets"
+  },
+  {
+    "name": "sake",
+    "desc": "A task runner for local and remote hosts"
+  },
+  {
+    "name": "sampler",
+    "desc": "Visualization for any shell command"
+  },
+  {
+    "name": "scc",
+    "desc": "A very fast accurate code counter with complexity calculations"
+  },
+  {
+    "name": "sc-im",
+    "desc": "An ncurses spreadsheet program for terminal"
+  },
+  {
+    "name": "scli",
+    "desc": "simple terminal user interface (TUI) for Signal"
+  },
+  {
+    "name": "scooter",
+    "desc": "Interactive find and replace in the terminal"
+  },
+  {
+    "name": "sd",
+    "desc": "Intuitive find & replace CLI (sed alternative)"
+  },
+  {
+    "name": "sen",
+    "desc": "Terminal User Interface for containers"
+  },
+  {
+    "name": "senpai",
+    "desc": "Your everyday IRC student"
+  },
+  {
+    "name": "serie",
+    "desc": "A rich git commit graph in your terminal, like magic"
+  },
+  {
+    "name": "serpl",
+    "desc": "A simple TUI for search and replace, akin to VS Code"
+  },
+  {
+    "name": "servitor",
+    "desc": "A fediverse client with a terminal interface"
+  },
+  {
+    "name": "shellcheck",
+    "desc": "A static analysis tool for shell scripts"
+  },
+  {
+    "name": "sherlock",
+    "desc": "Hunt down social media accounts by username across social networks"
+  },
+  {
+    "name": "sidecar",
+    "desc": "A TUI dashboard for AI coding agents"
+  },
+  {
+    "name": "sig",
+    "desc": "interactive grep. (for streaming)"
+  },
+  {
+    "name": "silicon",
+    "desc": "create beautiful image of your source code"
+  },
+  {
+    "name": "simtool",
+    "desc": "A beautiful and powerful TUI for managing iOS simulators"
+  },
+  {
+    "name": "sizeof",
+    "desc": "A command-line tool to calculate the size of data structures"
+  },
+  {
+    "name": "sl",
+    "desc": "Cure your bad habit of mistyping"
+  },
+  {
+    "name": "slack-term",
+    "desc": "A Slack client for your terminal"
+  },
+  {
+    "name": "slides",
+    "desc": "A terminal based presentation tool"
+  },
+  {
+    "name": "slumber",
+    "desc": "Terminal-based HTTP/REST client"
+  },
+  {
+    "name": "slurm",
+    "desc": "Realtime traffic statistics for network interfaces"
+  },
+  {
+    "name": "smartcat",
+    "desc": "Putting a brain behind cat(1)"
+  },
+  {
+    "name": "smassh",
+    "desc": "Smassh your Keyboard, TUI Edition"
+  },
+  {
+    "name": "sncli",
+    "desc": "A TUI and CLI for Simplenote"
+  },
+  {
+    "name": "snipt",
+    "desc": "A powerful text snippet expansion tool"
+  },
+  {
+    "name": "snitch",
+    "desc": "A TUI for inspecting network connections, like netstat for humans"
+  },
+  {
+    "name": "snowmachine",
+    "desc": "Make it snow in the terminal"
+  },
+  {
+    "name": "sntop",
+    "desc": "A simple network top for monitoring connectivity"
+  },
+  {
+    "name": "so",
+    "desc": "A terminal interface for Stack Overflow"
+  },
+  {
+    "name": "sot",
+    "desc": "Command-line System Observation Tool"
+  },
+  {
+    "name": "sou",
+    "desc": "A tool for exploring files in container image layers"
+  },
+  {
+    "name": "soundscope",
+    "desc": "A TUI audio file analyzer tool"
+  },
+  {
+    "name": "spiel",
+    "desc": "Display richly-styled presentations using your terminal"
+  },
+  {
+    "name": "spotify-player",
+    "desc": "A Spotify player in the terminal with full feature parity"
+  },
+  {
+    "name": "spotify-tui",
+    "desc": "Spotify for the terminal written in Rust"
+  },
+  {
+    "name": "sprofile",
+    "desc": "Blazingly fast TUI application for viewing your Spotify listening activity"
+  },
+  {
+    "name": "sq",
+    "desc": "The missing swiss-army knife tool for wrangling data"
+  },
+  {
+    "name": "sqlit",
+    "desc": "A user friendly TUI for SQL databases"
+  },
+  {
+    "name": "sqly",
+    "desc": "Easily execute SQL against CSV/TSV/LTSV/JSON and Excel with shell"
+  },
+  {
+    "name": "squall",
+    "desc": "A TUI SQLite viewer and editor"
+  },
+  {
+    "name": "squix",
+    "desc": "A minimal CLI tool for managing and executing SQL queries with a TUI"
+  },
+  {
+    "name": "srgn",
+    "desc": "A syntax\u2011aware grep alternative with code edits"
+  },
+  {
+    "name": "sshclick",
+    "desc": "Terminal based assisted management of your SSH config files"
+  },
+  {
+    "name": "ssh-list",
+    "desc": "An SSH connection manager with a TUI interface"
+  },
+  {
+    "name": "ssh-para",
+    "desc": "Parallel SSH jobs manager interactive CLI"
+  },
+  {
+    "name": "sshs",
+    "desc": "Terminal user interface for SSH"
+  },
+  {
+    "name": "ssl-checker",
+    "desc": "Fast and beautiful program to check all your https endpoint"
+  },
+  {
+    "name": "ssm",
+    "desc": "Streamline SSH connections with a simple TUI"
+  },
+  {
+    "name": "starlit",
+    "desc": "A minimal, cute and customizable weather cli"
+  },
+  {
+    "name": "stew",
+    "desc": "An independent package manager for compiled binaries"
+  },
+  {
+    "name": "stormy",
+    "desc": "Minimal, customizable, and neofetch-like weather CLI"
+  },
+  {
+    "name": "strace-tui",
+    "desc": "A terminal user interface (TUI) for visualizing and exploring strace output"
+  },
+  {
+    "name": "stree",
+    "desc": "A simple directory tree command for listing AWS S3 bucket"
+  },
+  {
+    "name": "sttr",
+    "desc": "A CLI/TUI tool to perform 30+ string transformations on text"
+  },
+  {
+    "name": "stu",
+    "desc": "A TUI application for AWS S3 written in Rust"
+  },
+  {
+    "name": "s-tui",
+    "desc": "terminal-based CPU stress and monitoring utility"
+  },
+  {
+    "name": "sunbeam",
+    "desc": "A general purpose command-line launcher"
+  },
+  {
+    "name": "superfile",
+    "desc": "fancy, modern file manager in the terminal"
+  },
+  {
+    "name": "superseedr",
+    "desc": "A BitTorrent client in your terminal"
+  },
+  {
+    "name": "surge",
+    "desc": "A blazing fast TUI download manager"
+  },
+  {
+    "name": "swaptop",
+    "desc": "A real-time swap usage monitor with a TUI"
+  },
+  {
+    "name": "systemctl-tui",
+    "desc": "A fast, simple TUI for interacting with systemd services and their logs"
+  },
+  {
+    "name": "systemd-manager-tui",
+    "desc": "A TUI for managing systemd services"
+  },
+  {
+    "name": "systeroid",
+    "desc": "A more powerful alternative to sysctl(8)"
+  },
+  {
+    "name": "tabiew",
+    "desc": "A lightweight TUI application to view and query tabular data files"
+  },
+  {
+    "name": "tailspin",
+    "desc": "A log file highlighter"
+  },
+  {
+    "name": "taproom",
+    "desc": "An interactive TUI for Homebrew"
+  },
+  {
+    "name": "taskdog",
+    "desc": "A terminal task manager with intelligent schedule optimization"
+  },
+  {
+    "name": "tasktimer",
+    "desc": "A dead simple TUI task timer"
+  },
+  {
+    "name": "taskwarrior-tui",
+    "desc": "A terminal user interface for taskwarrior"
+  },
+  {
+    "name": "tatuin",
+    "desc": "Task Aggregator TUI for N providers"
+  },
+  {
+    "name": "taws",
+    "desc": "A terminal based AWS resource viewer and manager"
+  },
+  {
+    "name": "tcpdump",
+    "desc": "A command-line network traffic analyzer"
+  },
+  {
+    "name": "tcping",
+    "desc": "A cross-platform ping program for TCP ports"
+  },
+  {
+    "name": "tcpterm",
+    "desc": "A terminal-based TCP dump viewer"
+  },
+  {
+    "name": "tealdeer",
+    "desc": "A very fast implementation of tldr in Rust"
+  },
+  {
+    "name": "tegratop",
+    "desc": "A TUI monitoring tool for Nvidia jetson boards"
+  },
+  {
+    "name": "television",
+    "desc": "A blazingly fast general purpose fuzzy finder TUI"
+  },
+  {
+    "name": "tempy",
+    "desc": "A simple TUI for displaying the current weather in the terminal"
+  },
+  {
+    "name": "tenere",
+    "desc": "A TUI interface for LLMs"
+  },
+  {
+    "name": "tere",
+    "desc": "A faster alternative to cd + ls"
+  },
+  {
+    "name": "termdbms",
+    "desc": "A terminal UI for editing database files"
+  },
+  {
+    "name": "termframe",
+    "desc": "Terminal output SVG screenshot tool"
+  },
+  {
+    "name": "terminaltexteffects",
+    "desc": "Inline Visual Effects in the Terminal"
+  },
+  {
+    "name": "termpicker",
+    "desc": "A color picker for the terminal"
+  },
+  {
+    "name": "termscp",
+    "desc": "A feature rich terminal file transfer tool"
+  },
+  {
+    "name": "termshark",
+    "desc": "A terminal UI (TUI) for tshark, inspired by Wireshark"
+  },
+  {
+    "name": "terraform-tui",
+    "desc": "A powerful terraform textual TUI"
+  },
+  {
+    "name": "tewi",
+    "desc": "Text-based interface for the Transmission BitTorrent daemon"
+  },
+  {
+    "name": "textql",
+    "desc": "Execute SQL against structured text like CSV or TSV"
+  },
+  {
+    "name": "textual-astview",
+    "desc": "A Textual-based Python AST viewing widget library and application"
+  },
+  {
+    "name": "textual-paint",
+    "desc": "MS Paint in your terminal"
+  },
+  {
+    "name": "tfjournal",
+    "desc": "Record Terraform runs with git context, timing, and resource events"
+  },
+  {
+    "name": "tgpt",
+    "desc": "AI Chatbots in the terminal without needing API keys"
+  },
+  {
+    "name": "tgt",
+    "desc": "A simple TUI for Telegram"
+  },
+  {
+    "name": "theattyr",
+    "desc": "A terminal theater for playing VT100 art and animations"
+  },
+  {
+    "name": "ticker",
+    "desc": "A terminal stock ticker with live updates and position tracking"
+  },
+  {
+    "name": "tickrs",
+    "desc": "Realtime ticker data in your terminal"
+  },
+  {
+    "name": "tig",
+    "desc": "A text-mode interface for Git"
+  },
+  {
+    "name": "tiki",
+    "desc": "A Markdown based git versioned documentation and issue management"
+  },
+  {
+    "name": "tinboard",
+    "desc": "A terminal-based client for pinboard.in"
+  },
+  {
+    "name": "tinifier",
+    "desc": "A CLI tool for compressing images using the TinyPNG service"
+  },
+  {
+    "name": "tiptop",
+    "desc": "Command-line system monitoring"
+  },
+  {
+    "name": "tldrc",
+    "desc": "A tldr client written in Rust"
+  },
+  {
+    "name": "tldr-pages",
+    "desc": "Collaborative cheatsheets for console commands"
+  },
+  {
+    "name": "tldx",
+    "desc": "A Domain Availability Research Tool"
+  },
+  {
+    "name": "tmate",
+    "desc": "instant terminal sharing"
+  },
+  {
+    "name": "tmux",
+    "desc": "An open-source terminal multiplexer"
+  },
+  {
+    "name": "tock",
+    "desc": "A powerful time tracking tool for the command line"
+  },
+  {
+    "name": "tofuref",
+    "desc": "A TUI for the OpenTofu provider registry"
+  },
+  {
+    "name": "tokei",
+    "desc": "Count your code, quickly"
+  },
+  {
+    "name": "toktop",
+    "desc": "htop but for LLM tokens"
+  },
+  {
+    "name": "toolong",
+    "desc": "A terminal application to view, tail, merge, and search log files"
+  },
+  {
+    "name": "toot",
+    "desc": "Interact with Mastodon directly in the terminal"
+  },
+  {
+    "name": "topgrade",
+    "desc": "Upgrade all the things"
+  },
+  {
+    "name": "tori",
+    "desc": "A TUI for multi-server Docker and host monitoring over SSH"
+  },
+  {
+    "name": "torra",
+    "desc": "Find and download torrents without leaving your CLI"
+  },
+  {
+    "name": "tortuise",
+    "desc": "A 3D gaussian splat viewer that works in your terminal"
+  },
+  {
+    "name": "tproxy",
+    "desc": "A cli tool to proxy and analyze TCP connections"
+  },
+  {
+    "name": "tracexec",
+    "desc": "A small utility for tracing/debugging program execution"
+  },
+  {
+    "name": "tracker",
+    "desc": "A terminal-based real-time satellite tracking and orbit prediction application"
+  },
+  {
+    "name": "tran",
+    "desc": "Securely transfer and send anything between computers with a TUI"
+  },
+  {
+    "name": "tre",
+    "desc": "A modern and improved alternative to the tree(1) command"
+  },
+  {
+    "name": "t-rec",
+    "desc": "Blazingly fast terminal recorder that generates animated gif images"
+  },
+  {
+    "name": "tredis",
+    "desc": "A modern TUI for managing Redis servers"
+  },
+  {
+    "name": "treemd",
+    "desc": "A TUI and CLI dual pane markdown viewer"
+  },
+  {
+    "name": "trex",
+    "desc": "A terminal app for RegEx visualization"
+  },
+  {
+    "name": "trippy",
+    "desc": "A TUI network diagnostics tool"
+  },
+  {
+    "name": "try-rs",
+    "desc": "A workspace manager for your temporary experiments"
+  },
+  {
+    "name": "ttyper",
+    "desc": "A terminal-based typing test"
+  },
+  {
+    "name": "ttyplot",
+    "desc": "A realtime terminal plotting utility with data input from stdin"
+  },
+  {
+    "name": "tufw",
+    "desc": "Terminal UI for ufw"
+  },
+  {
+    "name": "tui-journal",
+    "desc": "Your journal app if you live in a terminal"
+  },
+  {
+    "name": "tuime",
+    "desc": "A colorful and customizable TUI clock written in Rust"
+  },
+  {
+    "name": "tuios",
+    "desc": "A TUI window manager for managing multiple terminal sessions"
+  },
+  {
+    "name": "tuisky",
+    "desc": "A TUI client for Bluesky"
+  },
+  {
+    "name": "tuistash",
+    "desc": "A terminal user interface for Logstash"
+  },
+  {
+    "name": "tukai",
+    "desc": "Terminal based touch typing application"
+  },
+  {
+    "name": "tuptime",
+    "desc": "Like uptime(1), but preserves shutdown / restart stats"
+  },
+  {
+    "name": "turm",
+    "desc": "TUI for the Slurm Workload Manager"
+  },
+  {
+    "name": "tut",
+    "desc": "A TUI for Mastodon with vim inspired keys"
+  },
+  {
+    "name": "twig",
+    "desc": "A high-performance terminal UI for exploring JSON and YAML files"
+  },
+  {
+    "name": "twitch-tui",
+    "desc": "A Twitch chat TUI client for the terminal"
+  },
+  {
+    "name": "typeinc",
+    "desc": "A cool ncurses based typing speed test tool"
+  },
+  {
+    "name": "typespeed",
+    "desc": "Test your typing speed, and challenge your friends"
+  },
+  {
+    "name": "typioca",
+    "desc": "Cozy typing speed tester in terminal"
+  },
+  {
+    "name": "typtea",
+    "desc": "A minimal terminal-based type-speed tester"
+  },
+  {
+    "name": "tz",
+    "desc": "A terminal based timezone helper"
+  },
+  {
+    "name": "tzupdate",
+    "desc": "Set the system timezone based on IP geolocation"
+  },
+  {
+    "name": "ugdb",
+    "desc": "An alternative TUI for gdb"
+  },
+  {
+    "name": "ugm",
+    "desc": "A TUI to view information about UNIX users and groups"
+  },
+  {
+    "name": "up",
+    "desc": "A tool for writing Linux pipes with instant live preview"
+  },
+  {
+    "name": "updo",
+    "desc": "Uptime monitoring CLI tool with alerting and advanced settings"
+  },
+  {
+    "name": "uuinfo",
+    "desc": "A tool to debug unique identifiers (UUID, ULID, Snowflake)"
+  },
+  {
+    "name": "vectro",
+    "desc": "The rpn calculator for your terminal"
+  },
+  {
+    "name": "vhs",
+    "desc": "Your CLI home video recorder"
+  },
+  {
+    "name": "viddy",
+    "desc": "A modern watch command, time machine and pager"
+  },
+  {
+    "name": "vifm",
+    "desc": "A file manager with curses interface"
+  },
+  {
+    "name": "vignore",
+    "desc": "A powerful tool to visualize ignored files"
+  },
+  {
+    "name": "vim",
+    "desc": "The ubiquitous text editor"
+  },
+  {
+    "name": "vi-mongo",
+    "desc": "A TUI for managing MongoDB databases"
+  },
+  {
+    "name": "visidata",
+    "desc": "A terminal spreadsheet multitool for discovering and arranging data"
+  },
+  {
+    "name": "vortix",
+    "desc": "A TUI for WireGuard and OpenVPN with real-time telemetry and leak guarding"
+  },
+  {
+    "name": "vscli",
+    "desc": "A CLI/TUI making it easy to launch Visual Studio Code (vscode) projects"
+  },
+  {
+    "name": "vtop",
+    "desc": "Wow such top. So stats. More better than regular top"
+  },
+  {
+    "name": "w3m",
+    "desc": "A pager and/or text-based browser"
+  },
+  {
+    "name": "wakey",
+    "desc": "A TUI built for managing and waking your devices using Wake-on-LAN"
+  },
+  {
+    "name": "weechat",
+    "desc": "The extensible chat client"
+  },
+  {
+    "name": "wg-cmd",
+    "desc": "TUI for managing WireGuard configuration files"
+  },
+  {
+    "name": "wget",
+    "desc": "A utility for non-interactive download of files from the web"
+  },
+  {
+    "name": "whosthere",
+    "desc": "A local area network (LAN) discovery tool with a modern TUI interface"
+  },
+  {
+    "name": "wifitui",
+    "desc": "A fast, featureful and friendly WiFi terminal UI"
+  },
+  {
+    "name": "wikiman",
+    "desc": "A universal offline documentation search engine for manual pages"
+  },
+  {
+    "name": "wiki-tui",
+    "desc": "A fast Wikipedia CLI/TUI client"
+  },
+  {
+    "name": "wiper",
+    "desc": "A TUI disk analyser and cleanup tool"
+  },
+  {
+    "name": "wireman",
+    "desc": "A TUI gRPC client for the terminal"
+  },
+  {
+    "name": "wiremix",
+    "desc": "A simple TUI audio mixer for PipeWire"
+  },
+  {
+    "name": "wizu",
+    "desc": "A fast, minimalist directory tree viewer"
+  },
+  {
+    "name": "wordgrinder",
+    "desc": "A cross-platform word processor for the terminal"
+  },
+  {
+    "name": "workos-cli",
+    "desc": "The Official WorkOS CLI for installing AuthKit integrations"
+  },
+  {
+    "name": "wtf",
+    "desc": "The personal information dashboard for your terminal"
+  },
+  {
+    "name": "wtfis",
+    "desc": "Passive hostname, domain and IP lookup tool for non-robots"
+  },
+  {
+    "name": "wut",
+    "desc": "A CLI that explains the output of your last command"
+  },
+  {
+    "name": "wuzz",
+    "desc": "An interactive TUI tool for HTTP inspection"
+  },
+  {
+    "name": "xan",
+    "desc": "The CSV magician"
+  },
+  {
+    "name": "xbps-tui",
+    "desc": "A TUI-wrapper for xbps package manager on Void Linux"
+  },
+  {
+    "name": "x-cmd",
+    "desc": "A compact swiss army knife for the terminal"
+  },
+  {
+    "name": "xfr",
+    "desc": "A modern iperf3 alternative with a live TUI"
+  },
+  {
+    "name": "xh",
+    "desc": "Friendly and fast tool for sending HTTP requests"
+  },
+  {
+    "name": "xleak",
+    "desc": "Expose Excel files in your terminal, no Microsoft Excel required"
+  },
+  {
+    "name": "xpdig",
+    "desc": "A TUI to explore crossplane traces"
+  },
+  {
+    "name": "xplr",
+    "desc": "A hackable, minimal, fast TUI file explorer"
+  },
+  {
+    "name": "xsv",
+    "desc": "A fast CSV command line toolkit written in Rust"
+  },
+  {
+    "name": "yai",
+    "desc": "Your AI powered terminal assistant"
+  },
+  {
+    "name": "yatto",
+    "desc": "Interactive Git-based todo-list for the command line"
+  },
+  {
+    "name": "yazi",
+    "desc": "Blazing fast terminal file manager written in Rust"
+  },
+  {
+    "name": "youplot",
+    "desc": "A command line tool that draw plots on the terminal"
+  },
+  {
+    "name": "youtube-dl",
+    "desc": "Download videos from YouTube and other video sites"
+  },
+  {
+    "name": "youtube-tui",
+    "desc": "An aesthetically pleasing YouTube TUI written in Rust"
+  },
+  {
+    "name": "yozefu",
+    "desc": "An TUI application for exploring data of a kafka cluster"
+  },
+  {
+    "name": "yt-dlp",
+    "desc": "A youtube-dl fork with additional features and fixes"
+  },
+  {
+    "name": "yt-x",
+    "desc": "Browse youtube from your terminal"
+  },
+  {
+    "name": "zeit",
+    "desc": "A simple command-line tool to track your time"
+  },
+  {
+    "name": "zeitfetch",
+    "desc": "Instantaneous snapshots of system information"
+  },
+  {
+    "name": "zellij",
+    "desc": "A terminal workspace with batteries included"
+  },
+  {
+    "name": "zenith",
+    "desc": "A terminal UI (TUI) for monitoring system resources"
+  },
+  {
+    "name": "zerobrew",
+    "desc": "A drop-in, 5-20x faster, experimental Homebrew alternative"
+  },
+  {
+    "name": "zf",
+    "desc": "A fuzzy finder that excels at filtering filepaths"
+  },
+  {
+    "name": "zigfetch",
+    "desc": "A minimal neofetch/fastfetch like system information tool"
+  },
+  {
+    "name": "zizmor",
+    "desc": "A static analysis tool for GitHub Actions"
+  },
+  {
+    "name": "zmate",
+    "desc": "Instant terminal sharing using Zellij"
+  },
+  {
+    "name": "zoxide",
+    "desc": "A smarter cd command. Supports all major shells"
+  },
+  {
+    "name": "zrok",
+    "desc": "a next-generation peer-to-peer sharing platform"
+  },
+  {
+    "name": "zuse",
+    "desc": "A sleek, minimal IRC client for your terminal"
+  }
+]
